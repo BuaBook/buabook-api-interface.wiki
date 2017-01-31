@@ -25,7 +25,7 @@ All responses will take the following format:
         response: object,
 
         command: string (OPTIONAL),
-        bot_id: number (OPTIONAL),
+        bot_id: number array (OPTIONAL),
         bot_request_id: uuid array (OPTIONAL)
     }
 
@@ -34,7 +34,7 @@ All responses will take the following format:
 
 If the response is related to a specific command instruction, the `command`, `bot_id` and `bot_request_id` arguments will also be returned.
 
-Note that the `bot_request_id` field returned is an array of UUIDs (as opposed to a single element in the command). This is due to the batching of requests performed in the Interface prior to sending to the BuaBook API.
+Note that the `bot_id` and `bot_request_id` fields returned are arrays (as opposed to a single element in the command). This is due to the batching of requests performed in the Interface prior to sending to the BuaBook API.
 
 ### Supported Response Types
 
