@@ -24,7 +24,7 @@ WebSockets are used to communicate with the Interface. Messages between the clie
 The following describes a simplified interaction with the Interface, along with the response types of the messages received by a client:
 
 * Open connection to Interface
-* Connection accepted and initial snapshot of messages sent to client
+* Connection accepted and [initial snapshot of messages](https://github.com/BuaBook/buabook-api-interface/wiki/Initial-Update-Messages) sent to client
     * `INITIAL_UPDATE`
 * Send command message
 * Requests sent to BuaBook API
