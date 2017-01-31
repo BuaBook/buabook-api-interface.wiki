@@ -16,3 +16,21 @@ To use the BuaBook API Interface, you need:
 * HTTPS and WebSocket connectivity to the BuaBook API as defined in the [BuaBook API documentation](http://buabook-api-documentation.s3-website-eu-west-1.amazonaws.com/)
 * Bi-directional WebSocket Text Message communication to the Interface
 * A BuaBook DEV / UAT / PROD account with "direct API access". Again see the [BuaBook API documentation](http://buabook-api-documentation.s3-website-eu-west-1.amazonaws.com/) for more information
+
+## Communicating with the Application
+
+WebSockets are used to communicate with the Interface. Messages between the client and the Interface must be in JSON. Description of the JSON format can be found on the [Command and Response Message Formats](https://github.com/BuaBook/buabook-api-interface/wiki/Command-and-Response-Message-Formats) page.
+
+The following describes a simplified interaction with the Interface, along with the response types of the messages received by a client:
+
+* Open connection to Interface
+* Connection accepted and initial snapshot of messages sent to client
+    * `INITIAL_UPDATE`
+* Send command message
+* Requests sent to BuaBook API
+    * `REQUEST_SENT`
+* Response received from BuaBook API
+    * `RESPONSE` if successful
+    * `RESPONSE_ERROR` if failure
+* Live updates from BuaBook API received throughout while WebSocket is open
+    * `UPDATE`
