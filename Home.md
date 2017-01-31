@@ -15,7 +15,7 @@ To use the BuaBook API Interface, you need:
 * JVM version 8 or greater (we use Oracle's)
 * HTTPS and WebSocket connectivity to the BuaBook API as defined in the [BuaBook API documentation](http://buabook-api-documentation.s3-website-eu-west-1.amazonaws.com/)
 * Bi-directional WebSocket Text Message communication with support for stringified JSON
-* A BuaBook DEV / UAT / PROD account with "direct API access". See the "Request Access to BuaBook API" page for more information.
+* A BuaBook DEV / UAT / PROD account with "direct API access". See the [Request Access to BuaBook API](https://github.com/BuaBook/buabook-api-interface/wiki/Request-Access-to-BuaBook-API) page for more information.
 
 ## Communicating with the Application
 
