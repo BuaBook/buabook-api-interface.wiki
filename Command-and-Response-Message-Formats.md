@@ -11,7 +11,7 @@ A command (or request) must take the following format:
         arguments: object
     }
 
-* `command` : One of the understood commands as listed in the "Accepted Commands and Arguments" page
+* `command` : One of the understood commands as listed in the [Accepted Commands and Arguments](https://github.com/BuaBook/buabook-api-interface/wiki/Accepted-Commands-and-Arguments) page
 * `bot_id` : A unique ID for the component connected to the Interface
 * `bot_request_id` : A UUID for each command to link commands and responses together
 * `arguments` : The arguments related to the specified command
