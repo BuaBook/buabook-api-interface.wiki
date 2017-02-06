@@ -8,6 +8,12 @@ We have released the BuaBook API Interface for use by anyone wanting to programm
 
 The application manages the communication between the BuaBook API and itself, handling session management (login and keep-alive) and providing a simplified API based on bi-directional WebSocket communication.
 
+## Quick Start
+
+* Visit the [releases](https://github.com/BuaBook/buabook-api-interface/releases) page to download the current version
+* Download the configuration file for development and add your BuaBook user name and password
+* [Start the application](https://github.com/BuaBook/buabook-api-interface/wiki/Building-and-Running#running)
+
 ## Application Requirements
 
 To use the BuaBook API Interface, you need:
