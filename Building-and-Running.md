@@ -18,5 +18,5 @@ Note that the `file:` part of the command above is important to tell Spring to l
 
 ### Enabling JMX
 
-The application supports JMX for some basic configuration (see separate JMX wiki page). Our *spring-common* library describes how to [start the JVM with JMX enabled](https://github.com/BuaBook/spring-common#enabling-jmx).
+The application supports JMX for some basic configuration (see the [JMX wiki page](https://github.com/BuaBook/buabook-api-interface/wiki/Application-Control-via-JMX)). Our *spring-common* library describes how to [start the JVM with JMX enabled](https://github.com/BuaBook/spring-common#enabling-jmx).
 
