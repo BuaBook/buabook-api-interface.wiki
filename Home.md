@@ -11,7 +11,7 @@ The application manages the communication between the BuaBook API and itself, ha
 ## Quick Start
 
 * Visit the [releases](https://github.com/BuaBook/buabook-api-interface/releases) page to download the current version
-* Download the configuration file for development and add your BuaBook user name and password
+* [Download the configuration file](https://raw.githubusercontent.com/BuaBook/buabook-api-interface/master/src/main/resources/api-interface.DEV.properties) for development and add your BuaBook user name and password
 * [Start the application](https://github.com/BuaBook/buabook-api-interface/wiki/Building-and-Running#running)
 
 ## Application Requirements
